@@ -523,16 +523,6 @@ body.menu-open {
   overflow: hidden;
 }
 
-.avatar-sticker {
-  position: absolute;
-  top: 1rem;
-  left: 1rem;
-  padding: 0.55rem 0.75rem;
-  border-radius: 999px;
-  background: rgba(255, 253, 248, 0.86);
-  border: 1px solid rgba(44, 52, 47, 0.12);
-}
-
 .avatar-placeholder {
   height: 100%;
   min-height: 16rem;
@@ -957,36 +947,65 @@ body.menu-open {
 
 @media (max-width: 47.99rem) {
   .hero-visual {
-    min-height: 28rem;
-  }
-
-  .paper-stage {
     min-height: 31rem;
   }
 
+  .paper-stage {
+    min-height: 34rem;
+  }
+
   .paper-main {
-    inset: 29% 12% 16% 12%;
+    inset: 31% 13% 14% 13%;
   }
 
   .paper-sage,
   .paper-blue {
-    width: 56%;
+    width: 51%;
     max-width: none;
   }
 
   .paper-sage {
-    top: 2%;
-    right: 0;
+    top: 0;
+    right: -2%;
   }
 
   .paper-blue {
-    bottom: 1%;
-    left: 0;
+    bottom: -2%;
+    left: -5%;
   }
 
   .contact-link {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 26rem) {
+  .hero-visual {
+    min-height: 33rem;
+  }
+
+  .paper-stage {
+    min-height: 35rem;
+  }
+
+  .paper-main {
+    inset: 33% 13% 13% 13%;
+  }
+
+  .paper-sage,
+  .paper-blue {
+    width: 49%;
+  }
+
+  .paper-sage {
+    top: 1%;
+    right: -4%;
+  }
+
+  .paper-blue {
+    bottom: -3%;
+    left: -7%;
   }
 }
 
