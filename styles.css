@@ -946,32 +946,54 @@ body.menu-open {
 }
 
 @media (max-width: 47.99rem) {
-  .hero-visual {
-    min-height: 31rem;
+  .site-header {
+    padding-bottom: 0.75rem;
+    background: linear-gradient(to bottom, rgba(248, 241, 228, 0.96), rgba(248, 241, 228, 0));
+    backdrop-filter: blur(8px);
   }
 
-  .paper-stage {
+  .hero {
+    min-height: auto;
+    padding-top: 1.25rem;
+  }
+
+  .hero-visual {
     min-height: 34rem;
   }
 
+  .paper-stage {
+    min-height: 37rem;
+  }
+
   .paper-main {
-    inset: 31% 13% 14% 13%;
+    inset: 35% 15% 13% 15%;
   }
 
   .paper-sage,
   .paper-blue {
-    width: 51%;
+    width: 45%;
     max-width: none;
   }
 
+  .paper-sage strong,
+  .paper-blue strong {
+    font-size: 0.95rem;
+    line-height: 1.28;
+  }
+
+  .paper-sage,
+  .paper-blue {
+    padding: 1rem 1rem 1.05rem;
+  }
+
   .paper-sage {
-    top: 0;
-    right: -2%;
+    top: -2%;
+    right: -6%;
   }
 
   .paper-blue {
-    bottom: -2%;
-    left: -5%;
+    bottom: -4%;
+    left: -9%;
   }
 
   .contact-link {
@@ -982,30 +1004,30 @@ body.menu-open {
 
 @media (max-width: 26rem) {
   .hero-visual {
-    min-height: 33rem;
-  }
-
-  .paper-stage {
     min-height: 35rem;
   }
 
+  .paper-stage {
+    min-height: 38rem;
+  }
+
   .paper-main {
-    inset: 33% 13% 13% 13%;
+    inset: 37% 15% 12% 15%;
   }
 
   .paper-sage,
   .paper-blue {
-    width: 49%;
+    width: 43%;
   }
 
   .paper-sage {
-    top: 1%;
-    right: -4%;
+    top: -3%;
+    right: -8%;
   }
 
   .paper-blue {
-    bottom: -3%;
-    left: -7%;
+    bottom: -5%;
+    left: -11%;
   }
 }
 
