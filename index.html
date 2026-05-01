@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Katrina Wong's portfolio showcasing her creative work and projects."
+    />
+    <title>Katrina Wong | GTM Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <noscript>
+      <style>
+        .nav-panel {
+          position: static;
+          display: grid !important;
+          margin-top: 0.75rem;
+          box-shadow: none;
+          background: transparent;
+          border: 0;
+          padding: 0;
+        }
+      </style>
+    </noscript>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to home section">
+          <span class="brand-name">Katrina</span>
+          <span class="brand-note">portfolio</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-menu"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="site-menu" hidden>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a class="nav-contact" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home">
+        <div class="section-frame hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal hero-reveal" style="--delay: 80ms">Post-sales automation, deliberately built</p>
+            <h1 class="hero-title reveal hero-reveal" style="--delay: 180ms">
+              Hi, I'm <span>Katrina</span>
+            </h1>
+            <p class="hero-subtitle reveal hero-reveal" style="--delay: 300ms">
+              I'm a GTM engineer who builds the automation layer between "deal closed" and "customer delighted." I care about building thoughtful, practical solutions to the real problems that come up in the post-sales journey, and I'm always looking for new ways to make work feel a little more human. 
+            </p>
+            <div class="hero-actions reveal hero-reveal" style="--delay: 420ms">
+              <a class="button button-primary" href="#projects">View Projects</a>
+              <a class="button button-secondary" href="#contact">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal hero-reveal" style="--delay: 240ms" aria-hidden="true">
+            <div class="paper-stage">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <div class="doodle doodle-dot"></div>
+              <div class="doodle doodle-loop"></div>
+              <div class="doodle doodle-star"></div>
+
+              <article class="paper paper-main">
+                <span class="paper-label">favorite rhythm</span>
+                <strong>sketch, refine, ship (also: walk dogs, pet cats, make espressos, repeat)</strong>
+              </article>
+
+              <article class="paper paper-side paper-sage">
+                <span class="paper-label">currently building</span>
+                <strong>competitive intelligence systems, prioritization models, home cafes</strong>
+              </article>
+
+              <article class="paper paper-side paper-blue">
+                <span class="paper-label">guilty pleasures</span>
+                <strong>logic puzzles, ambiguous problems, and projects with a little creative mess </strong>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-frame">
+          <div class="section-heading reveal">
+            <p class="section-kicker">About Me</p>
+            <h2>Calm layouts, clear ideas, and a little personality in the details.</h2>
+          </div>
+
+          <div class="about-panel reveal">
+            <div class="about-visual" aria-label="Profile image">
+              <div class="avatar-sticker">profile image</div>
+              <!-- Replace the src below if you want to swap in a different portrait later. -->
+              <img
+                class="avatar-image"
+                src="./1689480866442.jpeg"
+                alt="Portrait of Katrina"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="about-copy">
+              <p class="sticker-label">My Story</p>
+              <p>
+                I came from strategy consulting and sales strategy and operations, spend way too much time in spreadsheets, and prefer building systems over fixing broken ones. 
+              </p>
+              <p>
+                Outside of workflows, I run a small petsitting business, am an avid home baker, and serial espresso enthusiast.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-frame">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Skills</p>
+            <h2>The tools and habits I keep close while I work.</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-group reveal">
+              <h3>Experiences</h3>
+              <ul class="tag-list" aria-label="Frontend skills">
+                <li>Strategy Consulting</li>
+                <li>GTM Strategy & Operations</li>
+                <li>Analyst Research</li>
+
+              </ul>
+            </article>
+
+            <article class="skill-group reveal">
+              <h3>Tools</h3>
+              <ul class="tag-list" aria-label="Tools">
+                <li>Clay</li>
+                <li>SQL</li>
+                <li>API integrations</li>
+                <li>Salesforce</li>
+                <li>Tableau</li>
+                <li>Clari</li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal">
+              <h3>Focus Areas</h3>
+              <ul class="tag-list" aria-label="Design skills">
+                <li>Post-sales systems</li>
+                <li>CS infrastructure</li>
+                <li>Signal routing and account scoring</li>
+                <li>Research automation</li>
+                <li>Competitive intelligence</li>
+              </ul>
+            </article>
+
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-frame">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Projects</p>
+            <h2>GTM automation systems I've built</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card reveal accent-sage">
+              <p class="project-number">01</p>
+              <h3>Account Disqualification Engine</h3>
+              <p>
+                A binary-gate workflow using the FETE framework to route ICP-fit vs. DQ decisions across multiple enrichment layers. The system combined multiple data sources and enrichment steps to determine whether an account should be disqualified from outreach.
+              </p>
+              <ul class="project-stack" aria-label="Technologies used for project one">
+                <li>Clay</li>
+                <li>FETE framework</li>
+                <li>Workflow Design</li>
+              </ul>
+              <div class="project-links">
+                <!-- Replace these links with your real documentation and repository URLs. -->
+                <a href="https://example.com/docs-one" target="_blank" rel="noreferrer">Project Documentation</a>
+          
+              </div>
+            </article>
+
+            <article class="project-card reveal accent-blue">
+              <p class="project-number">02</p>
+              <h3>Competitive Intelligence Tracker</h3>
+              <p>
+                An auto-updating system to monitor competitor product launches, pricing changes, and G2 review themes. Replaced reactive Googling with proactive signal tracking - competitive intelligence that stays current without manual research sprints. 
+              </p>
+              <ul class="project-stack" aria-label="Technologies used for project two">
+                <li>Clay</li>
+                <li>Research Automation</li>
+                <li>Competitive Intelligence</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://example.com/docs-two" target="_blank" rel="noreferrer">Project Documentation</a>
+
+              </div>
+            </article>
+
+            <article class="project-card reveal accent-coral">
+              <p class="project-number">03</p>
+              <h3>Customer Success Account Prioritization Model</h3>
+              <p>
+                A scoring system that combined internal signals (product usage, support tickets, account growth, engagement) with external signals (funding events, executive changes, job postings) to help CS teams prioritize accounts for outreach. Built the business logic for deterministic routing - no AI ambiguity, just clear qualification criteria
+          
+              </p>
+              <ul class="project-stack" aria-label="Technologies used for project three">
+                <li>Post-sales</li>
+                <li>SQL</li>
+                <li>Account Scoring</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://example.com/docs-three" target="_blank" rel="noreferrer">Project Documentation</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-frame">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Contact</p>
+            <h2>If you want to talk about a project, an idea, or a future collaboration, say hello.</h2>
+          </div>
+
+          <div class="contact-layout reveal">
+            <p class="contact-copy">
+             I'm open to GTM engineering contracts, post-sales automation projects, and good conversations about systems that actually work. Hit me up if you want to talk about anything from workflow design to the best espresso machines for home cafes.
+            </p>
+
+            <div class="contact-links" aria-label="Contact links">
+              <a class="contact-link" href="mailto:hello@example.com">
+                <span>Email</span>
+                <strong>katrinawong38@gmail.com</strong>
+              </a>
+            
+              <a
+                class="contact-link"
+                href="https://www.linkedin.com/in/katrina-w"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>LinkedIn</span>
+                <strong>www.linkedin.com/in/katrina-w</strong>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Katrina<span aria-hidden="true">/</span> <span id="current-year"></span></p>
+    </footer>
+  </body>
+</html>
